@@ -22,7 +22,35 @@
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 12 Dec 2026 11:36:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:08:12 +0000</lastBuildDate>
+    <item>
+      <title>The Daily Plant — Crossvine (Bignonia capreolata)</title>
+      <description>A winter-timed deep dive on crossvine, the semi-evergreen native vine that gives you bronze-purple winter foliage and some of the earliest hummingbird nectar of spring. We cover ID and the comparison with trumpet creeper, the East Coast range question, culture and suckering, wildlife value, the cultivars worth specifying, and how to site and prune it. Then a six-plant recall quiz: buttonbush, Miscanthus, Dryopteris, Platanus, Eryngium, and sweetgum.
+
+In this episode:
+• Bignonia capreolata (Crossvine) — 
+• Crossvines — 
+• Bignonia capreolata — 
+• Crossvine fact sheet — 
+• Bignonia capreolata — 
+• Vines — 
+• Crossvine Plant Guide — </description>
+      <itunes:summary>A winter-timed deep dive on crossvine, the semi-evergreen native vine that gives you bronze-purple winter foliage and some of the earliest hummingbird nectar of spring. We cover ID and the comparison with trumpet creeper, the East Coast range question, culture and suckering, wildlife value, the cultivars worth specifying, and how to site and prune it. Then a six-plant recall quiz: buttonbush, Miscanthus, Dryopteris, Platanus, Eryngium, and sweetgum.
+
+In this episode:
+• Bignonia capreolata (Crossvine) — 
+• Crossvines — 
+• Bignonia capreolata — 
+• Crossvine fact sheet — 
+• Bignonia capreolata — 
+• Vines — 
+• Crossvine Plant Guide — </itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/plantcast-d7fafc/audio/2026-12-13-000002.mp3" length="11181745" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/plantcast-d7fafc/audio/2026-12-13-000002.mp3#11181745</guid>
+      <pubDate>Sun, 13 Dec 2026 05:08:11 +0000</pubDate>
+      <itunes:duration>15:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Daily Plant — Southern Magnolia (Magnolia grandiflora)</title>
       <description>A designer's deep dive on Southern magnolia, the broadleaf evergreen tree that anchors winter structure across the Southeast and is pushed hard into the mid-Atlantic. We cover its true Coastal Plain range and the East Coast nativity caveat, cold hardiness and winter burn at the northern edge, the shade-and-litter problem beneath it, its beetle-visited flowers and bird-fed seeds, recent naturalization in the North Carolina Piedmont, and how the major cultivars actually compare. Closes with a review quiz on Stewartia, Lagerstroemia, Asarum, Leucothoe, Helleborus, and sourwood.
@@ -1329,36 +1357,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/plantcast-d7fafc/audio/2026-10-08-000201.mp3#8514739</guid>
       <pubDate>Thu, 08 Oct 2026 04:14:22 +0000</pubDate>
       <itunes:duration>11:37</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily Plant — Chinese Silvergrass (Miscanthus)</title>
-      <description>A mid-fall deep dive on Miscanthus, the East Asian ornamental grass genus whose plumes are peaking right now on roadsides and in gardens alike. We cover the taxonomy and reproductive biology behind its slow-motion invasion of the East Coast, the shifting 2026 regulatory picture, the cultivar landscape including reduced-fertility breeding efforts, and the native substitutes already in a designer's palette that do the same design job with real ecological payback. Review quiz covers Aesculus, Aquilegia, Berberis, and Diervilla.
-
-In this episode:
-• Miscanthus sinensis (Chinese Silvergrass) — 
-• On the Lookout for Non-Native Invasive Plants: Miscanthus — 
-• Massachusetts Prohibited Plant List - Updates — 
-• Move Over Miscanthus, Three Native Grasses to Plant Instead — 
-• Erianthus giganteus (Giant Plumegrass, Sugarcane Plumegrass) — 
-• Giant Miscanthus (Miscanthus giganteus): A Perennial Biomass Crop — 
-• Miscanthus sinensis 'Morning Light' — 
-• Miscanthus sinensis, Chinese Silvergrass — </description>
-      <itunes:summary>A mid-fall deep dive on Miscanthus, the East Asian ornamental grass genus whose plumes are peaking right now on roadsides and in gardens alike. We cover the taxonomy and reproductive biology behind its slow-motion invasion of the East Coast, the shifting 2026 regulatory picture, the cultivar landscape including reduced-fertility breeding efforts, and the native substitutes already in a designer's palette that do the same design job with real ecological payback. Review quiz covers Aesculus, Aquilegia, Berberis, and Diervilla.
-
-In this episode:
-• Miscanthus sinensis (Chinese Silvergrass) — 
-• On the Lookout for Non-Native Invasive Plants: Miscanthus — 
-• Massachusetts Prohibited Plant List - Updates — 
-• Move Over Miscanthus, Three Native Grasses to Plant Instead — 
-• Erianthus giganteus (Giant Plumegrass, Sugarcane Plumegrass) — 
-• Giant Miscanthus (Miscanthus giganteus): A Perennial Biomass Crop — 
-• Miscanthus sinensis 'Morning Light' — 
-• Miscanthus sinensis, Chinese Silvergrass — </itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/plantcast-d7fafc/audio/2026-10-07-031200.mp3" length="9317230" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/plantcast-d7fafc/audio/2026-10-07-031200.mp3#9317230</guid>
-      <pubDate>Wed, 07 Oct 2026 07:30:08 +0000</pubDate>
-      <itunes:duration>12:44</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
