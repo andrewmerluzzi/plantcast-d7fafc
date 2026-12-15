@@ -22,7 +22,45 @@
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 14 Dec 2026 13:03:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:53:47 +0000</lastBuildDate>
+    <item>
+      <title>The Daily Plant — Andromeda (Pieris)</title>
+      <description>A genus deep dive on Pieris: the ubiquitous Japanese andromeda, our own scarce mountain andromeda of the southern Appalachians, the remarkable climbing fetterbush of the Deep South coastal plain, and the hybrid Brouwers Beauty. We cover the andromeda lace bug and the University of Georgia resistance screening, Phytophthora and siting, winter bud interest, toxicity and ecological value, cultivar picks, and how a designer should actually specify it. Closes with a six-question recall quiz on Chrysanthemum, Taxus, Lindera benzoin, Agastache, Juniperus, and Illicium.
+
+In this episode:
+• Pieris japonica (Japanese Andromeda) — 
+• Pieris floribunda (Mountain Andromeda) — 
+• Pieris 'Brouwer's Beauty' — 
+• Andromeda lace bug — 
+• Andromeda, Japanese (Pieris) — Plant Pest Handbook — 
+• Pieris cultivars avoid lace bugs — 
+• Japanese Andromeda — 
+• Pieris floribunda species profile — 
+• Pieris floribunda — 
+• Pieris floribunda — 
+• Pieris phillyreifolia: the opportunistic climbing fetterbush — 
+• Climbing fetterbush — </description>
+      <itunes:summary>A genus deep dive on Pieris: the ubiquitous Japanese andromeda, our own scarce mountain andromeda of the southern Appalachians, the remarkable climbing fetterbush of the Deep South coastal plain, and the hybrid Brouwers Beauty. We cover the andromeda lace bug and the University of Georgia resistance screening, Phytophthora and siting, winter bud interest, toxicity and ecological value, cultivar picks, and how a designer should actually specify it. Closes with a six-question recall quiz on Chrysanthemum, Taxus, Lindera benzoin, Agastache, Juniperus, and Illicium.
+
+In this episode:
+• Pieris japonica (Japanese Andromeda) — 
+• Pieris floribunda (Mountain Andromeda) — 
+• Pieris 'Brouwer's Beauty' — 
+• Andromeda lace bug — 
+• Andromeda, Japanese (Pieris) — Plant Pest Handbook — 
+• Pieris cultivars avoid lace bugs — 
+• Japanese Andromeda — 
+• Pieris floribunda species profile — 
+• Pieris floribunda — 
+• Pieris floribunda — 
+• Pieris phillyreifolia: the opportunistic climbing fetterbush — 
+• Climbing fetterbush — </itunes:summary>
+      <enclosure url="https://andrewmerluzzi.github.io/plantcast-d7fafc/audio/2026-12-15-064451.mp3" length="15789419" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://andrewmerluzzi.github.io/plantcast-d7fafc/audio/2026-12-15-064451.mp3#15789419</guid>
+      <pubDate>Tue, 15 Dec 2026 11:53:47 +0000</pubDate>
+      <itunes:duration>21:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Daily Plant — False Cypress (Chamaecyparis)</title>
       <description>A genus deep dive on Chamaecyparis for the East Coast designer: Atlantic white cedar as the native wetland conifer, sole host of Hessel's hairstreak, alongside the Japanese Hinoki and Sawara cypresses that fill foundation plantings. We cover identification against Thuja and Juniperus, the taxonomic reshuffling around Nootka and Leyland cypress, culture, how the cultivar lines age, and where each one earns a spot in a winter-structure palette. Closes with a six-plant review quiz.
@@ -1341,32 +1379,6 @@ In this episode:
       <guid isPermaLink="false">https://andrewmerluzzi.github.io/plantcast-d7fafc/audio/2026-10-10-150321.mp3#8264281</guid>
       <pubDate>Sun, 11 Oct 2026 12:22:13 +0000</pubDate>
       <itunes:duration>11:16</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Daily Plant — American Sweetgum (Liquidambar styraciflua)</title>
-      <description>A deep dive on American sweetgum, the East Coast's most polarizing fall-color tree: its surprising taxonomy, its range from New England into Central America, the ecological payload most designers never mention, and why the fruitless cultivars solve only half the siting problem. Closes with a recall quiz on Rhododendron, Helenium, Nandina domestica, and Dryopteris.
-
-In this episode:
-• Liquidambar styraciflua (American Sweet Gum) — 
-• Liquidambar styraciflua 'Rotundiloba' (Fruitless Sweetgum) — 
-• Liquidambar styraciflua - Plant Finder — 
-• Liquidambar — 
-• Finally, a Reason to Love the Sweet Gum Tree — 
-• Luna moth (Actias luna) — </description>
-      <itunes:summary>A deep dive on American sweetgum, the East Coast's most polarizing fall-color tree: its surprising taxonomy, its range from New England into Central America, the ecological payload most designers never mention, and why the fruitless cultivars solve only half the siting problem. Closes with a recall quiz on Rhododendron, Helenium, Nandina domestica, and Dryopteris.
-
-In this episode:
-• Liquidambar styraciflua (American Sweet Gum) — 
-• Liquidambar styraciflua 'Rotundiloba' (Fruitless Sweetgum) — 
-• Liquidambar styraciflua - Plant Finder — 
-• Liquidambar — 
-• Finally, a Reason to Love the Sweet Gum Tree — 
-• Luna moth (Actias luna) — </itunes:summary>
-      <enclosure url="https://andrewmerluzzi.github.io/plantcast-d7fafc/audio/2026-10-09-000130.mp3" length="6058727" type="audio/mpeg"/>
-      <guid isPermaLink="false">https://andrewmerluzzi.github.io/plantcast-d7fafc/audio/2026-10-09-000130.mp3#6058727</guid>
-      <pubDate>Fri, 09 Oct 2026 04:10:25 +0000</pubDate>
-      <itunes:duration>8:12</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
